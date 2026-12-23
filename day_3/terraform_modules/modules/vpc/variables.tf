@@ -9,11 +9,6 @@ variable "instance_type" {
 
 }
 
-variable "region" {
-  description = "The AWS region to deploy resources"
-  type        = string
-}
-
 variable "name_tag" {
   description = "The Name tag for the EC2 instance"
   type        = string
